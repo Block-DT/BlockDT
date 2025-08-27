@@ -93,8 +93,8 @@ source venv/bin/activate  # Linux/macOS
 # venv\Scripts\activate   # Windows
 
 # Run with specific config file
-streamlit run streamlit_main.py config_owner.json  # For contract owner
-streamlit run streamlit_main.py config_user.json   # For regular user
+streamlit run streamlit_main.py config-owner.json  # For contract owner
+streamlit run streamlit_main.py config-user.json   # For regular user
 ```
 
 **Running Multiple Instances:**
@@ -102,17 +102,17 @@ You can run the app with different configurations simultaneously. Streamlit will
 
 ```bash
 # Terminal 1 - Owner interface
-streamlit run streamlit_main.py config_owner.json
+streamlit run streamlit_main.py config-owner.json
 # Available at http://localhost:8501
 
 # Terminal 2 - User interface (in new terminal)  
-streamlit run streamlit_main.py config_user.json
+streamlit run streamlit_main.py config-user.json
 # Available at http://localhost:8502
 ```
 
 **Configuration Files:**
-- `config_owner.json` - Contract administrator with full privileges
-- `config_user.json` - Regular user with limited privileges
+- `config-owner.json` - Contract administrator with full privileges
+- `config-user.json` - Regular user with limited privileges
 - You can also specify any custom config file path
 
 ## Project Structure
